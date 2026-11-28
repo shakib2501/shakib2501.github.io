@@ -1,1 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio — design concept</title>
+<style>
+:root{font-family:Arial,Helvetica,sans-serif;
+color:#202123;
+background:#f7f8fa;
+font-synthesis:none}*{box-sizing:border-box}body{margin:0}a{color:inherit;
+text-decoration:none}a:focus-visible{outline:3px solid #315dff;
+outline-offset:6px}.draft{background:#202123;
+color:#fff;
+padding:12px 6%;
+font-size:14px;
+text-align:center}nav{display:flex;
+justify-content:space-between;
+align-items:center;
+padding:30px 6%;
+border-bottom:1px solid #d8dbe1}.brand{font-weight:800;
+font-size:20px}nav div{display:flex;
+gap:28px;
+font-size:16px}main{padding:0 6%}.hero{padding:85px 0 75px;
+position:relative}.eyebrow{text-transform:uppercase;
+letter-spacing:.14em;
+font-size:14px;
+font-weight:700;
+color:#535a69}h1{font-size:clamp(58px,8.8vw,132px);
+letter-spacing:-.075em;
+line-height:1.01;
+max-width:1100px;
+margin:28px 0 34px;
+font-weight:600}h1 span{color:#315dff}.intro{display:flex;
+justify-content:space-between;
+align-items:end;
+gap:30px}.intro p{font-size:20px;
+line-height:1.6;
+max-width:510px;
+color:#535a69;
+margin:0}.button{background:#202123;
+color:white;
+padding:19px 25px;
+display:inline-block;
+border-radius:4px;
+white-space:nowrap}.section-head{display:flex;
+justify-content:space-between;
+align-items:baseline;
+border-top:1px solid #cdd1d9;
+padding-top:30px;
+margin:0 0 30px}h2{font-size:36px;
+letter-spacing:-.04em;
+margin:0}.section-head span{font-size:14px;
+color:#616979}.projects{display:grid;
+grid-template-columns:1fr 1fr;
+gap:32px;
+padding-bottom:90px}.art{height:340px;
+display:grid;
+place-items:center;
+overflow:hidden;
+border-radius:5px;
+background:#dfe6ff}.art.second{background:#d8e7df}.window{width:75%;
+background:#fff;
+border-radius:9px;
+box-shadow:0 28px 50px #18348422;
+transform:rotate(-5deg);
+padding:23px}.window .bar{height:7px;
+background:#e8ebf3;
+width:35%;
+margin-bottom:22px}.window strong{font-size:27px;
+letter-spacing:-1px}.blocks{display:flex;
+gap:12px;
+margin-top:22px}.blocks i{height:90px;
+flex:1;
+background:#315dff;
+border-radius:5px}.blocks i:nth-child(2){background:#bac9ff}.blocks i:nth-child(3){background:#e0e6fa}.poster{background:#184938;
+width:57%;
+height:265px;
+transform:rotate(7deg);
+padding:28px;
+color:#def6b2;
+box-shadow:0 25px 40px #18382d24;
+display:flex;
+flex-direction:column;
+justify-content:space-between}.poster strong{font-size:52px;
+line-height:.95;
+letter-spacing:-3px}.poster span{font-size:14px}.project-meta{display:flex;
+justify-content:space-between;
+align-items:baseline;
+gap:15px}h3{font-size:23px;
+font-weight:600;
+letter-spacing:-.03em;
+margin:22px 0 8px}.project-meta span{font-size:14px;
+color:#616979}.project p{font-size:16px;
+line-height:1.6;
+color:#616979;
+margin:0}.about{display:grid;
+grid-template-columns:1fr 2fr;
+gap:60px;
+padding:55px 0 85px;
+border-top:1px solid #cdd1d9}.about p{font-size:27px;
+line-height:1.5;
+letter-spacing:-.025em;
+margin:0 0 25px}.tags{display:flex;
+flex-wrap:wrap;
+gap:10px}.tags span{font-size:14px;
+padding:10px 14px;
+border:1px solid #cdd1d9;
+border-radius:25px}.contact{background:#315dff;
+color:white;
+padding:65px 6%}.contact h2{font-size:clamp(42px,6vw,80px);
+margin:20px 0;
+letter-spacing:-.06em}.contact p{font-size:18px;
+line-height:1.6}.contact .eyebrow{color:#e2e8ff}footer{padding:25px 6%;
+display:flex;
+justify-content:space-between;
+font-size:14px;
+color:#616979}@media(max-width:700px){nav div{gap:15px}.hero{padding-top:55px}.intro{align-items:start;
+flex-direction:column}.projects{grid-template-columns:1fr}.art{height:290px}.about{grid-template-columns:1fr;
+gap:25px}.section-head{gap:20px}.section-head span{max-width:120px;
+text-align:right}.project-meta{display:block}.project-meta span{display:block;
+margin-bottom:8px}footer{gap:20px}}
 
+html{scroll-behavior:smooth}button,textarea{font:inherit}button,summary{cursor:pointer}button:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid #ffbd59;
+outline-offset:4px}nav,nav div{flex-wrap:wrap;
+gap:20px}.journey{padding-bottom:80px}.timeline{display:grid;
+grid-template-columns:1fr 1.6fr;
+gap:30px}.steps{display:flex;
+flex-direction:column;
+gap:12px}.step{padding:22px;
+text-align:left;
+background:transparent;
+border:1px solid #cdd1d9;
+border-radius:6px}.step[aria-pressed=true]{background:#202123;
+color:white}.chapter{padding:32px;
+background:#e5ebff;
+border-radius:8px}.chapter h3{font-size:32px}.chapter p{font-size:18px;
+line-height:1.7}.chapter small{font-size:14px;
+color:#535a69}details{margin-top:20px;
+border-top:1px solid #cdd1d9;
+padding-top:15px}summary{padding:8px 0;
+font-weight:bold}.project details p{margin-top:15px}.connect-grid{display:grid;
+grid-template-columns:1fr 1fr;
+gap:35px}.reasons{display:flex;
+flex-wrap:wrap;
+gap:10px}.reason{border:1px solid white;
+background:transparent;
+color:white;
+border-radius:25px;
+padding:12px 17px}.reason[aria-pressed=true]{background:white;
+color:#244ce5}.channels{display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-top:30px}.channel{padding:17px;
+border:1px solid #b8c7ff;
+border-radius:6px}.channel span{display:block;
+font-size:14px;
+margin-top:8px}.composer{background:white;
+color:#202123;
+padding:25px;
+border-radius:8px}.composer label{display:block;
+margin-bottom:15px;
+font-weight:bold}textarea{width:100%;
+min-height:170px;
+padding:15px;
+border:1px solid #bac1d1;
+border-radius:5px;
+font-size:16px;
+line-height:1.6}.composer button{border:0;
+margin-top:15px}.composer #status,.contact .note{font-size:14px;
+line-height:1.6}.art>*{transition:transform .3s}.project:hover .art>*{transform:rotate(0)}@media(max-width:700px){.timeline,.connect-grid{grid-template-columns:1fr}.steps{flex-direction:row;
+flex-wrap:wrap}.step{flex:1;
+min-width:130px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.art>*{transition:none}}
+</style>
+</head>
+<body>
+<div class="draft">Design concept • Name, copy, and project artwork are placeholders</div>
+<nav>
+<a class="brand" href="#">Your Name.</a>
+<div>
+<a href="#work">Work</a>
+<a href="#journey">Journey</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+<main>
+<section class="hero">
+<div class="eyebrow">Your name / Your specialty</div>
+<h1>A little curiosity.<br>A lot of <span>possibility.</span>
+</h1>
+<div class="intro">
+<p>A space for the things you make, the problems you solve, and the ideas you’re exploring.</p>
+<a class="button" href="#work">Explore selected work</a>
+</div>
+</section>
+<section id="work">
+<div class="section-head">
+<h2>Selected work</h2>
+<span>Illustrative project layouts</span>
+</div>
+<div class="projects">
+<article class="project">
+<div class="art" aria-label="Illustrative blue interface artwork">
+<div class="window">
+<div class="bar">
+</div>
+<strong>A clearer perspective.</strong>
+<div class="blocks">
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+</div>
+</div>
+</div>
+<div class="project-meta">
+<h3>Your flagship project</h3>
+<span>Project type / Year</span>
+</div>
+<p>The challenge, your contribution, and what changed because of your work.</p>
+<details>
+<summary>Explore the project story</summary>
+<p>
+<strong>The challenge:</strong> Add the problem and who it affected.</p>
+<p>
+<strong>My contribution:</strong> Add your role, decisions, and tools.</p>
+<p>
+<strong>The outcome:</strong> Add verified results and what you learned.</p>
+</details>
+</article>
+<article class="project">
+<div class="art second" aria-label="Illustrative green typographic artwork">
+<div class="poster">
+<span>AN IDEA WORTH EXPLORING</span>
+<strong>Make<br>room for<br>what’s next.</strong>
+<span>PROJECT PLACEHOLDER</span>
+</div>
+</div>
+<div class="project-meta">
+<h3>Something you’re proud of</h3>
+<span>Project type / Year</span>
+</div>
+<p>A second story that reveals a different side of your skills and interests.</p>
+<details>
+<summary>Explore the project story</summary>
+<p>
+<strong>The challenge:</strong> Add the problem and who it affected.</p>
+<p>
+<strong>My contribution:</strong> Add your role, decisions, and tools.</p>
+<p>
+<strong>The outcome:</strong> Add verified results and what you learned.</p>
+</details>
+</article>
+</div>
+</section>
+<section class="journey" id="journey">
+<div class="section-head">
+<h2>My journey</h2>
+<span>Milestones to personalize</span>
+</div>
+<div class="timeline">
+<div class="steps" aria-label="Journey chapters">
+<button class="step" aria-pressed="true" aria-controls="chapter" data-chapter="0">Where it started</button>
+<button class="step" aria-pressed="false" aria-controls="chapter" data-chapter="1">Learning by doing</button>
+<button class="step" aria-pressed="false" aria-controls="chapter" data-chapter="2">What’s next</button>
+</div>
+<div class="chapter" id="chapter" aria-live="polite">
+<small>STORY AND DATES TO BE ADDED</small>
+<h3 id="chapter-title">Where it started</h3>
+<p id="chapter-copy">Add your background, education, and what first sparked your interest in your field.</p>
+</div>
+</div>
+</section>
+<section class="about" id="about">
+<h2>Behind the work</h2>
+<div>
+<p>Your story belongs here: what you do, what draws you to it, and the perspective you bring.</p>
+<div class="tags">
+<span>Your core skill</span>
+<span>Your favorite tool</span>
+<span>Your area of interest</span>
+</div>
+</div>
+</section>
+</main>
+<section class="contact" id="contact">
+<div class="eyebrow">People, possibilities, and good conversations</div>
+<h2>Let’s find<br>common ground.</h2>
+<p>Choose a reason to connect and personalize a conversation starter.</p>
+<div class="connect-grid">
+<div>
+<div class="reasons" aria-label="Reason to connect">
+<button class="reason" aria-pressed="true" data-reason="0">Collaborate</button>
+<button class="reason" aria-pressed="false" data-reason="1">Discuss a role</button>
+<button class="reason" aria-pressed="false" data-reason="2">Exchange ideas</button>
+<button class="reason" aria-pressed="false" data-reason="3">Say hello</button>
+</div>
+<div class="channels">
+<div class="channel">
+<strong>Email</strong>
+<span>Address to be added</span>
+</div>
+<div class="channel">
+<strong>LinkedIn</strong>
+<span>Profile to be added</span>
+</div>
+<div class="channel">
+<strong>GitHub</strong>
+<span>Profile to be added</span>
+</div>
+<div class="channel">
+<strong>Book a conversation</strong>
+<span>Scheduling link to be added</span>
+</div>
+</div>
+<p class="note">Connection channels become active when your links are added.</p>
+</div>
+<div class="composer">
+<label for="message">Your conversation starter</label>
+<textarea id="message">Hi! I have a project idea and would love to explore working together. Here’s what I have in mind: </textarea>
+<button class="button" id="copy" type="button">Copy message</button>
+<p id="status" role="status">Draft only. No message is sent from this page.</p>
+</div>
+</div>
+</section>
+<footer>
+<span>Your Name — Portfolio</span>
+<span>Initial visual direction</span>
+</footer>
+<script>
+const chapters=[['Where it started','Add your background, education, and what first sparked your interest in your field.'],['Learning by doing','Add a first role, a meaningful project, or a turning point. Share the challenge, your contribution, and what you learned.'],['What’s next','Add what you are working on now, what you want to learn next, and the opportunities or people you would love to connect with.']];
+
+document.querySelectorAll('[data-chapter]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-chapter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+const c=chapters[Number(b.dataset.chapter)];
+document.getElementById('chapter-title').textContent=c[0];
+document.getElementById('chapter-copy').textContent=c[1];
+}));
+
+const starters=['Hi! I have a project idea and would love to explore working together. Here’s what I have in mind: ','Hi! I’d love to discuss a role on our team. Here’s a little about the opportunity: ','Hi! I’d enjoy exchanging ideas and learning from each other. Something I’m exploring lately: ','Hi! I came across your portfolio and wanted to introduce myself. A little about me: '];
+
+const drafts={};
+let active=0;
+const message=document.getElementById('message');
+document.querySelectorAll('[data-reason]').forEach(b=>b.addEventListener('click',()=>{drafts[active]=message.value;
+active=Number(b.dataset.reason);
+message.value=drafts[active]??starters[active];
+document.querySelectorAll('[data-reason]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+document.getElementById('status').textContent='Draft only. No message is sent from this page.';
+}));
+
+document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(message.value);
+document.getElementById('status').textContent='Copied. Paste your message into your preferred channel.';
+}catch{message.focus();
+message.select();
+document.getElementById('status').textContent='Copy the selected message using your keyboard or browser menu.';
+}});
+
+</script>
+</body>
+</html>
